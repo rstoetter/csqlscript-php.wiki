@@ -13,6 +13,6 @@ _____
 
 ## The API documentation
 
-- If you want to use the classes in your projects, then use the [ApiIndex](pub-rstoetter-cSqlScript--index.md)
-- If you want to develop the classes, then use the [DevApiIndex](dev-rstoetter-cSqlScript--index.md)
+- If you want to use the classes in your projects, then use the [ApiIndex](pub-rstoetter-cSqlScript--index)
+- If you want to develop the classes, then use the [DevApiIndex](dev-rstoetter-cSqlScript--index)
 _____
